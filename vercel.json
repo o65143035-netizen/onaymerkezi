@@ -1,4 +1,6 @@
 {
+  "cleanUrls": true,
+  "trailingSlash": true,
   "rewrites": [
     { "source": "/whatsapp-sanal-numara/", "destination": "/whatsapp-sanal-numara.html" },
     { "source": "/sanal-numara-fiyatlari/", "destination": "/sanal-numara-fiyatlari.html" },
@@ -9,6 +11,12 @@
     { "source": "/turkiye-sanal-numara/", "destination": "/turkiye-sanal-numara.html" },
     { "source": "/whatsapp-business-sanal-numara/", "destination": "/whatsapp-business-sanal-numara.html" },
     { "source": "/telegram-instagram-sms-onay/", "destination": "/telegram-instagram-sms-onay.html" },
-    { "source": "/ucretsiz-vs-ucretli-sanal-numara/", "destination": "/ucretsiz-vs-ucretli-sanal-numara.html" }
+    { "source": "/ucretsiz-vs-ucretli-sanal-numara/", "destination": "/ucretsiz-vs-ucretli-sanal-numara.html" },
+    { "source": "/gmail-sms-dogrulama/", "destination": "/gmail-sms-dogrulama.html" },
+    { "source": "/discord-tiktok-sms-onay/", "destination": "/discord-tiktok-sms-onay.html" },
+    { "source": "/sanal-numara-guvenligi/", "destination": "/sanal-numara-guvenligi.html" },
+    { "source": "/uluslararasi-numara-kodlari/", "destination": "/uluslararasi-numara-kodlari.html" },
+    { "source": "/sanal-numara-baslangic-rehberi/", "destination": "/sanal-numara-baslangic-rehberi.html" },
+    { "source": "/hesap-kurtarma-telefon-numarasi/", "destination": "/hesap-kurtarma-telefon-numarasi.html" }
   ]
 }
