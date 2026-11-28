@@ -16,6 +16,7 @@
     { "source": "/discord-tiktok-sms-onay/", "destination": "/discord-tiktok-sms-onay.html" },
     { "source": "/sanal-numara-guvenligi/", "destination": "/sanal-numara-guvenligi.html" },
     { "source": "/uluslararasi-numara-kodlari/", "destination": "/uluslararasi-numara-kodlari.html" },
-    { "source": "/sanal-numara-baslangic-rehberi/", "destination": "/sanal-numara-baslangic-rehberi.html" }
+    { "source": "/sanal-numara-baslangic-rehberi/", "destination": "/sanal-numara-baslangic-rehberi.html" },
+    { "source": "/hesap-kurtarma-telefon-numarasi/", "destination": "/hesap-kurtarma-telefon-numarasi.html" }
   ]
 }
